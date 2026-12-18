@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecotrace"
+version = "0.1.0"
+description = "Environmental Intelligence and Predictive Analytics Platform"
+requires-python = ">=3.12,<3.14"
+dependencies = ["numpy>=1.26,<3", "pandas>=2.2,<4", "plotly>=5.24,<7", "streamlit>=1.40,<2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
